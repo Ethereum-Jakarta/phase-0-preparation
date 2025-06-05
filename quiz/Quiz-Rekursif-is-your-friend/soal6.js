@@ -18,10 +18,20 @@ RULES
 function palindromeRecursive(sentence) {
     //code here - saran bikin fungsi rekursif didalam sini
     //lalu bandingkan dengan sentence
-    const rev = sentence.split('').reverse().join('');
-    if (sentence.length === rev.length) return sentence === rev;
-    return palindromeRecursive(rev);
+    if (sentence[0] !== sentence[sentence.length - 1]) {
+        return false;
+    }
+
+    let noFirst = sentence.slice(1);
+    let noLast = noFirst.slice(0, noFirst.length - 1);
+    
+    if (!noLast || noLast.length === 1) {
+        return true;
+    } 
+
+    return palindromeRecursive(noLast);
 }
+
 
 // TEST CASES
 console.log(palindromeRecursive('katak')); // true

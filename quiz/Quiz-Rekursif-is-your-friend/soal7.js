@@ -15,14 +15,19 @@
 function parseNumber(equation) {
   //code here
   if (equation % 10 === 0) return equation;
-  const str = equation.toString().split('').reverse().join('');
-  if (str.length === 1) return str;
-  let res = str[str.length - 1];
-  for (let i = 0; i < str.length - 1; i++) {
-    res += '0';
+
+  const str = equation.toString();
+  if (str.length === 1) {
+    return str;
   }
-  res += ' + ';
-  return res + parseNumber(str.slice(0, str.length - 1));
+
+  let angka = str[0];
+  for (let i = 0; i < str.length - 1; i++) {
+    angka += '0';
+  }
+  angka += ' + ';
+  
+  return angka + parseNumber(str.slice(1));
 };
 
 console.log(parseNumber(3333)) // 3000+300+30+3  // 3000 + 300 + 30 + 3

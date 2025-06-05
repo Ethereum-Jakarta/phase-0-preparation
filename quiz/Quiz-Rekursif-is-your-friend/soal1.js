@@ -15,10 +15,11 @@ RULES
 
 function angkaTerbesar(sentence) {
   //code here
-  if (sentence.length === 0) return -1;
-  const sort = sentence.sort();
-  if (sort) return sort[sort.length - 1];
-  return angkaTerbesar(sentence);
+  let len = sentence.length;
+  if (sentence[0] < sentence[len - 1]) {
+    sentence[0] = sentence[len - 1];
+  }
+  return len === 0 ? -1 : len === 1 ? sentence[0] : angkaTerbesar(sentence.slice(0, len - 1));
 }
 
 // TEST CASES
