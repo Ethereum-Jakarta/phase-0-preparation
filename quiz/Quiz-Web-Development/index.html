@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <section class="box">
+      <h2 style="margin-top: 16px; margin-bottom: 16px; text-align: center">
+        My To Do List
+      </h2>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search..."
+        onkeyup="search()"
+      />
+
+      <div class="addTask">
+        <input type="text" id="myInput" placeholder="Add new task..." />
+        <span onclick="newElement()" class="addBtn">Add</span>
+      </div>
+
+      <ul id="myUL">
+        <li>Hit the gym</li>
+        <li class="checked">Pay bills</li>
+        <li>Meet George</li>
+        <li>Buy eggs</li>
+        <li>Read a book</li>
+        <li>Organize office</li>
+      </ul>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,155 @@
+body {
+  margin: 60px 0px;
+  min-width: 412px;
+  width: 100%;
+  background: #393b3e;
+  color: #edf0f4;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+/* Include the padding and border in an element's total width and height */
+* {
+  box-sizing: border-box;
+}
+
+/* Remove margins and padding from the list */
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Style the list items */
+ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 12px 40px;
+  border-radius: 8px;
+  list-style-type: none;
+  background: #e9e9eb;
+  font-size: 16px;
+  color: #393b3e;
+  transition: 0.3s;
+
+  /* make the list items unselectable */
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+/* Darker background-color on hover */
+ul li:hover {
+  opacity: 90%;
+}
+
+ul li.checked {
+  background: #838488;
+  color: #393c41;
+  text-decoration: line-through;
+}
+
+ul li.checked::before {
+  background-color: #1c2124;
+}
+
+.box {
+  display: flex;
+  gap: 12px;
+  padding: 46px;
+  flex-direction: column;
+  background: #1c2124;
+  min-width: 400px;
+  width: 40%;
+  border-radius: 32px;
+}
+
+.addTask {
+  display: flex;
+  gap: 8px;
+}
+
+/* Style the input */
+input {
+  margin: 0;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  color: #ffffff;
+  font-size: 16px;
+  background: #393c41;
+}
+
+/* Style the "Add" button */
+.addBtn {
+  border-radius: 8px;
+  padding: 10px;
+  width: 20%;
+  background: #22579d;
+  color: #edf0f4;
+  float: left;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.addBtn:hover {
+  opacity: 75%;
+}
+
+/* Style the close button */
+.close {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+ul li.checked .close:hover {
+  background: #a53f3f;
+  color: white;
+}
+
+.close:hover {
+  background-color: #f44336;
+  color: white;
+}
+
+/* Style the header */
+.header {
+  background-color: #f44336;
+  padding: 30px 40px;
+  color: white;
+  text-align: center;
+}
+
+/* Clear floats after the header */
+.header:after {
+  content: "";
+  display: table;
+  clear: both;
+}
