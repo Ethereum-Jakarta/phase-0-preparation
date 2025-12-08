@@ -23,6 +23,22 @@ CONSTRAINTS
 
 function deleteUndefinedKeys(data) {
   //code here
+  let result = [];
+
+  if (data.length < 1) return "No data";
+
+  for (let i = 0; i < data.length; i++) {
+    const objek = data[i];
+    
+    const newObjek = {};
+    for (const key in objek) {
+      if (objek[key] === undefined) continue;
+      newObjek[key] = objek[key];
+    }
+    result = [...result, newObjek];
+  }
+  
+  return result;
 }
 
 console.log(deleteUndefinedKeys([{
