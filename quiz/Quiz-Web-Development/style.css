@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+ul li {
+  cursor: pointer;
+  position: relative;
+  padding: 16px;
+  background: white;
+  font-size: 16px;
+  transition: 0.2s;
+  border-bottom: 1px solid #eee;
+  user-select: none;
+}
+
+ul li:nth-child(odd) {
+  background: white;
+}
+
+ul li:hover {
+  background: #f8f9fa;
+}
+
+ul li.checked {
+  background: white;
+  color: #adb5bd;
+  text-decoration: line-through;
+}
+
+.header {
+  background-color: white;
+  padding: 24px;
+  color: #212529;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  border-bottom: 2px solid #eee;
+}
+
+input {
+  margin: 0;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 16px;
+}
+
+.close {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 16px 16px;
+  border: none;
+  background: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #adb5bd;
+  transition: 0.2s;
+}
+
+.close:hover {
+  color: #ff6b6b;
+}
+
+/* Styles untuk search functionality */
+.search-btn {
+  padding: 8px 12px;
+  margin-left: 8px;
+  background: #6c757d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+  border-radius: 4px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn:hover {
+  background-color: #5a6268;
+}
+
+.search-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background-color: #f8f9fa;
+}
+
+.search-container.active {
+  height: 60px;
+  padding: 12px 24px;
+  border-bottom: 1px solid #eee;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+  outline: none;
+  border-color: #228be6;
+  box-shadow: 0 0 0 2px rgba(34, 139, 230, 0.2);
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-container input {
+  flex: 1;
+  min-width: 0;
+}
+
+.addBtn {
+  padding: 8px 16px;
+  background: #228be6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+  border-radius: 4px;
+  border: none;
+  white-space: nowrap;
+}
+
+.addBtn:hover {
+  background-color: #1c7ed6;
+}

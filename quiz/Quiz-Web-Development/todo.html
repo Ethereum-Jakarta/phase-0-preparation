@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="myDIV" class="header">
+        <h2>My To Do List</h2>
+        <div class="input-container">
+            <input type="text" id="myInput" placeholder="Title...">
+            <button onclick="newElement()" class="addBtn">Add</button>
+            <button onclick="toggleSearch()" class="search-btn" title="Search tasks">
+                🔍
+            </button>
+        </div>
+    </div>
+
+    <div class="search-container" id="searchContainer">
+        <input type="text" id="searchInput" placeholder="Search tasks..." onkeyup="searchTasks()">
+    </div>
+
+    <ul id="myUL">
+        <li>Hit the gym</li>
+        <li class="checked">Pay bills</li>
+        <li>Meet George</li>
+        <li>Buy eggs</li>
+        <li>Read a book</li>
+        <li>Organize office</li>
+    </ul>
+
+    <script src="todo.js"></script>
+</body>
+</html>
