@@ -33,3 +33,12 @@ list.addEventListener(
   },
   false,
 );
+
+const cari = document.getElementById("cari");
+cari.addEventListener("input", function () {
+  const li = document.querySelectorAll("li");
+  li.forEach((e) => {
+    if (!e.textContent.includes(cari.value)) e.style.display = "none";
+    else  e.style.display = "";
+  });
+});

@@ -14,6 +14,10 @@ li {
 
 .addBtn {
   background-color: white;
+  display: inline-block; 
+  padding: 10px 20px;
+  cursor: pointer;
+  white-space: nowrap; 
 }
 
 ul {
@@ -21,4 +25,14 @@ ul {
 }
 .close {
   float: right;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+}
+
+input {
+  flex: 1;
+  padding: 10px 20px;
 }
