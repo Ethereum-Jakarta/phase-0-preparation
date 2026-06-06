@@ -25,9 +25,10 @@ function findNotRelative(arr1, arr2) {
   for (let i = 0; i < arr1.length; i++) {
     let bool = false;
     for (let j = 0;j < arr2.length; j++) {
-      if (arr1[i] == arr2[j]) 
+      if (arr1[i] == arr2[j]){
        bool = true;
        break;
+      }
     }
     if (bool == false) res.push(arr1[i]);
   }
